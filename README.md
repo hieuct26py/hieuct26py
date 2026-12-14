@@ -5,7 +5,7 @@
   Passionate about building scalable APIs, optimizing database performance, and solving complex algorithmic challenges. Transitioned from Competitive Programming to Software Engineering.
 </p>
 
-- 🔭 **Currently working on:** High-performance Backend Architecture, focusing on **Node.js, Express, and PostgreSQL** (Transaction management, lock ordering).
+- 🔭 **Currently working on:** High-performance Backend Architecture, focusing on **Node.js, Express, and PostgreSQL**.
 - 🌱 **Currently learning:** System Design, Caching mechanisms, and Automation Testing (SDET).
 - 🏆 **Background:** Competitive Science.
 - 📫 **How to reach me:** **hieuct26.py@gmail.com**
